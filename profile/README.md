@@ -1,20 +1,26 @@
 # Ralphovi
 
-> **Your household's data belongs on your own machines.**
+> **IT should make private life better, not only companies' balance sheets.**
 
-A household keeps important records: bank statements, investments, loans, and family
-history. Banks, brokers and apps lock those records into formats and services you don't
-control. Ralphovi builds tools to get them out and keep them yourself.
+Ralphovi is the code behind **[Haushalt digital](https://haushaltdigital.de)**
+(in English: [Digital household](https://digitalhousehold.eu)), a blog about digitising
+and automating a household with self-hosted tools: paperwork, finances, school and
+everyday life. The blog explains each setup so you can rebuild it. The code to rebuild it
+is here.
 
-Three rules guide the projects:
+Every part has to meet four rules:
 
-1. **Self-hosted.** Everything runs on your own hardware. No account to create, no
-   service in the path, nothing that stops working when a vendor changes its mind.
-2. **Open formats.** Data goes into formats you can read without our tools: OFX for
-   statements, plain-text ledgers for bookkeeping. They will still be readable long
-   after the software that wrote them is gone.
-3. **You decide.** Automation proposes and you approve. Nothing is booked, filed or
-   changed without your OK.
+1. **It makes life better.** Each tool has to save time, money or worry. It isn't an
+   end in itself.
+2. **It's cheap to run.** Every euro has to earn its keep.
+3. **It doesn't lock you in.** No subscription you can't cancel without everything
+   falling apart, and no handing your life over to a company to run it. Data stays in
+   open formats, such as OFX for statements and plain-text ledgers for bookkeeping, so
+   you can read it without our tools.
+4. **It's secure.** Your data stays at home, it isn't shared with the next company,
+   and it's protected against attackers.
+
+Automation proposes and you decide: nothing is booked, filed or changed without your OK.
 
 ## Money
 
