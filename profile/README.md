@@ -1,8 +1,8 @@
-# Ralphovi
+# Digital household
 
-> **IT should make private life better, not only companies' balance sheets.**
+> **IT should make everyones life better, not only companies' balance sheets.**
 
-Ralphovi is the code behind **[Haushalt digital](https://haushaltdigital.de)**
+This org is the code behind **[Haushalt digital](https://haushaltdigital.de)**
 (in English: [Digital household](https://digitalhousehold.eu)), a blog about digitising
 and automating a household with self-hosted tools: paperwork, finances, school and
 everyday life. The blog explains each setup so you can rebuild it. The code to rebuild it
